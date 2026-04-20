@@ -89,7 +89,7 @@ test.describe("Contact testcases", () => {
   });
   test.only("Contact Delete test", async ({ page, request }) => {
     const Data = {
-      firstName: "Bigyan:",
+      firstName: "Bigyan",
       lastName: "Thapa Tamang",
       birthdate: "2004-10-31",
       email: "bigyanthapa@gmail.com",
@@ -106,7 +106,7 @@ test.describe("Contact testcases", () => {
       testData.validUser.password,
       { request },
     );
-    await createEntity(Data, accessToken, "/contacts", { request });
+    //await createEntity(Data, accessToken, "/contacts", { request });
     page.reload();
     await contact.viewContact();
     const id = await getEntity(accessToken, "/contacts", "200", { request });
