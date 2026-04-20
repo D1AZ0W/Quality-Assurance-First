@@ -54,7 +54,7 @@ test.describe("Contact testcases", () => {
   });
   test("Contact Edit test", async ({ page, request }) => {
     const Data = {
-      firstName: "Bigyan:",
+      firstName: "Bigyan",
       lastName: "Thapa Tamang",
       birthdate: "2004-10-31",
       email: "bigyanthapa@gmail.com",
